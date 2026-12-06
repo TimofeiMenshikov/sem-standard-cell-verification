@@ -1,0 +1,143 @@
+{
+  "cell_id": "90-330522",
+  "expected_type": "UO",
+  "actual_physical_type_in_project_ground_truth": null,
+  "crop_shape": [
+    32,
+    64
+  ],
+  "fresh_ordinary_UO": 1858,
+  "common_fresh_functional_nominal": 160354,
+  "common_fresh_functional_known_changes": 6,
+  "classification": {
+    "original_mlp": {
+      "top_three_softmax": {
+        "UO": 0.22933223843574524,
+        "TE": 0.12079805880784988,
+        "SY": 0.11371897161006927
+      },
+      "expected_probability": 0.22933223843574524,
+      "alarm_if_expected_probability_at_most": 0.011791849366424582,
+      "ordinary_UO_with_argmax_other_type": 1577,
+      "alternative_argmax_rule_on_common_fresh": {
+        "case_alarm": false,
+        "fp": 23813,
+        "tp": 5
+      }
+    },
+    "original_cnn": {
+      "top_three_softmax": {
+        "UM": 0.4733845591545105,
+        "PA": 0.2422267198562622,
+        "UO": 0.1338493674993515
+      },
+      "expected_probability": 0.1338493674993515,
+      "alarm_if_expected_probability_at_most": 0.003584566184573836,
+      "ordinary_UO_with_argmax_other_type": 284,
+      "alternative_argmax_rule_on_common_fresh": {
+        "case_alarm": true,
+        "fp": 13116,
+        "tp": 6
+      }
+    },
+    "expanded_cnn": {
+      "top_three_softmax": {
+        "UO": 0.9212584495544434,
+        "UM": 0.0685131773352623,
+        "AM": 0.004452086519449949
+      },
+      "expected_probability": 0.9212584495544434,
+      "alarm_if_expected_probability_at_most": 0.010945041719576231,
+      "ordinary_UO_with_argmax_other_type": 43,
+      "alternative_argmax_rule_on_common_fresh": {
+        "case_alarm": false,
+        "fp": 13304,
+        "tp": 5
+      }
+    }
+  },
+  "reference_comparison": {
+    "original_pair_multi": {
+      "count": 4,
+      "min": -4.106907367706299,
+      "median": -2.407991647720337,
+      "max": -2.1803905963897705,
+      "threshold_on_median": 1.0964689254760742
+    },
+    "expanded_pair_multi": {
+      "count": 8,
+      "min": -1.0240273475646973,
+      "median": -0.8466740846633911,
+      "max": -0.522947371006012,
+      "threshold_on_median": 0.8329938650131226
+    }
+  },
+  "detection": {
+    "original_mlp": {
+      "case_risk": 1.472584843635559,
+      "threshold": 4.440346717834473,
+      "case_alarm": false,
+      "all_functional_scored": 210197,
+      "rank_all_functional_min": 21237,
+      "rank_all_functional_max": 21237,
+      "fresh_ordinary_UO_with_risk_at_least_case": 1597,
+      "fresh_ordinary_UO_working_threshold_fp": 61,
+      "fp_if_cut_at_case_on_common_fresh": 16342
+    },
+    "original_cnn": {
+      "case_risk": 2.0110394954681396,
+      "threshold": 5.631117820739746,
+      "case_alarm": false,
+      "all_functional_scored": 210197,
+      "rank_all_functional_min": 6027,
+      "rank_all_functional_max": 6027,
+      "fresh_ordinary_UO_with_risk_at_least_case": 10,
+      "fresh_ordinary_UO_working_threshold_fp": 0,
+      "fp_if_cut_at_case_on_common_fresh": 4730
+    },
+    "expanded_cnn": {
+      "case_risk": 0.0820150151848793,
+      "threshold": 4.51486873626709,
+      "case_alarm": false,
+      "all_functional_scored": 219212,
+      "rank_all_functional_min": 85265,
+      "rank_all_functional_max": 85265,
+      "fresh_ordinary_UO_with_risk_at_least_case": 279,
+      "fresh_ordinary_UO_working_threshold_fp": 0,
+      "fp_if_cut_at_case_on_common_fresh": 60949
+    },
+    "original_pair_multi": {
+      "case_risk": -2.407994270324707,
+      "threshold": 1.0964689254760742,
+      "case_alarm": false,
+      "all_functional_scored": 210197,
+      "rank_all_functional_min": 121015,
+      "rank_all_functional_max": 121015,
+      "fresh_ordinary_UO_with_risk_at_least_case": 1582,
+      "fresh_ordinary_UO_working_threshold_fp": 2,
+      "fp_if_cut_at_case_on_common_fresh": 92656
+    },
+    "expanded_pair_multi": {
+      "case_risk": -0.846672534942627,
+      "threshold": 0.8329938650131226,
+      "case_alarm": false,
+      "all_functional_scored": 219212,
+      "rank_all_functional_min": 40187,
+      "rank_all_functional_max": 40187,
+      "fresh_ordinary_UO_with_risk_at_least_case": 201,
+      "fresh_ordinary_UO_working_threshold_fp": 32,
+      "fp_if_cut_at_case_on_common_fresh": 29014
+    },
+    "expanded_combined": {
+      "case_risk": -0.0549664376394086,
+      "threshold": 0.18489571359038753,
+      "case_alarm": false,
+      "all_functional_scored": 219212,
+      "rank_all_functional_min": 50351,
+      "rank_all_functional_max": 50351,
+      "fresh_ordinary_UO_with_risk_at_least_case": 215,
+      "fresh_ordinary_UO_working_threshold_fp": 0,
+      "fp_if_cut_at_case_on_common_fresh": 35675
+    }
+  }
+}

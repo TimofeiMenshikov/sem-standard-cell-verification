@@ -1,0 +1,98 @@
+[
+  {
+    "grid": [
+      10,
+      10
+    ],
+    "kind": "std",
+    "crops_verified": 249
+  },
+  {
+    "grid": [
+      10,
+      10
+    ],
+    "kind": "fill",
+    "crops_verified": 81
+  },
+  {
+    "grid": [
+      29,
+      10
+    ],
+    "kind": "std",
+    "crops_verified": 173
+  },
+  {
+    "grid": [
+      29,
+      10
+    ],
+    "kind": "fill",
+    "crops_verified": 101
+  },
+  {
+    "grid": [
+      37,
+      17
+    ],
+    "kind": "std",
+    "crops_verified": 283
+  },
+  {
+    "grid": [
+      37,
+      17
+    ],
+    "kind": "fill",
+    "crops_verified": 129
+  },
+  {
+    "grid": [
+      28,
+      29
+    ],
+    "kind": "std",
+    "crops_verified": 302
+  },
+  {
+    "grid": [
+      28,
+      29
+    ],
+    "kind": "fill",
+    "crops_verified": 97
+  },
+  {
+    "grid": [
+      15,
+      35
+    ],
+    "kind": "std",
+    "crops_verified": 235
+  },
+  {
+    "grid": [
+      15,
+      35
+    ],
+    "kind": "fill",
+    "crops_verified": 120
+  },
+  {
+    "grid": [
+      6,
+      6
+    ],
+    "kind": "std",
+    "crops_verified": 2
+  },
+  {
+    "grid": [
+      6,
+      6
+    ],
+    "kind": "fill",
+    "crops_verified": 7
+  }
+]

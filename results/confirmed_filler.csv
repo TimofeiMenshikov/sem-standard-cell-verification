@@ -1,0 +1,8 @@
+method,cell_id,ranked,status,score,flag,rank_min,rank_max
+template_sqdiff_shift,90-283878,8178,unsupported_type,,,,
+template_zncc,90-283878,8178,unsupported_type,,,,
+intensity_knn,90-283878,8178,unsupported_type,,,,
+hog_svm,90-283878,8178,unsupported_type,,,,
+extra_trees,90-283878,8178,unsupported_type,,,,
+pixel_mlp,90-283878,8178,unsupported_type,,,,
+cell_cnn,90-283878,8178,unsupported_type,,,,

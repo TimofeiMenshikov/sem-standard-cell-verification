@@ -1,0 +1,212 @@
+{
+  "ordered_prefix_references": [
+    {
+      "fields": 186,
+      "policy": "frozen",
+      "aligned_references": 255,
+      "sha256": "8b750ee5db3102f7c89025ec403569b4921b0673c396e1a42c53d290cd21a7e4",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 186,
+      "policy": "online",
+      "aligned_references": 399,
+      "sha256": "7fbb0fcdaf51827b4072d785edbd8038740fa96d62cb0652b666212c872c7157",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 322,
+      "policy": "frozen",
+      "aligned_references": 291,
+      "sha256": "ed923ad736f4c23b6524fbe011a0c7f1fb0c63235499ee4e52a239165ddac424",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 322,
+      "policy": "online",
+      "aligned_references": 530,
+      "sha256": "104c49601bbfc6cb6ed940a8574077daaf711d67e3aced20c3392fc0a500e5d4",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 451,
+      "policy": "frozen",
+      "aligned_references": 443,
+      "sha256": "ff4220ef714e352cd69e5ab7e447a65460a03f55d5103d4af8a3e47332a36007",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 451,
+      "policy": "online",
+      "aligned_references": 740,
+      "sha256": "0d592ed0d6ead296cb5b66eb6609d9ba8700a6cae0d04d97797c29400d2e26a3",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 691,
+      "policy": "frozen",
+      "aligned_references": 679,
+      "sha256": "b8e935373bfb99102da753c7601df0953a6ddae5a835353eb986dd2010113c12",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 691,
+      "policy": "online",
+      "aligned_references": 1122,
+      "sha256": "196845f4f830be0599aa32076daac58c6aafaa6ded65105cd4e5057d7934b199",
+      "original_counts_recorded": true
+    },
+    {
+      "fields": 1116,
+      "policy": "frozen",
+      "aligned_references": 766,
+      "sha256": "846d2c10a8498eaaebe63f9dd7b095b11c9b1d397bd3e162de9fe0119be6c13a",
+      "original_counts_recorded": false
+    },
+    {
+      "fields": 1116,
+      "policy": "online",
+      "aligned_references": 1302,
+      "sha256": "568e6fd14bb5cc735b1c221ec73eeed6ebfa6155c9ae43a6607270594a3e27b2",
+      "original_counts_recorded": false
+    }
+  ],
+  "independently_recomputed_fields": [
+    {
+      "grid": [
+        10,
+        10
+      ],
+      "cell_views": 330,
+      "functional_decisions": 249,
+      "filler_decisions": 81
+    },
+    {
+      "grid": [
+        37,
+        12
+      ],
+      "cell_views": 321,
+      "functional_decisions": 197,
+      "filler_decisions": 124
+    },
+    {
+      "grid": [
+        30,
+        15
+      ],
+      "cell_views": 331,
+      "functional_decisions": 235,
+      "filler_decisions": 96
+    },
+    {
+      "grid": [
+        31,
+        15
+      ],
+      "cell_views": 279,
+      "functional_decisions": 193,
+      "filler_decisions": 86
+    },
+    {
+      "grid": [
+        33,
+        17
+      ],
+      "cell_views": 338,
+      "functional_decisions": 237,
+      "filler_decisions": 101
+    },
+    {
+      "grid": [
+        34,
+        19
+      ],
+      "cell_views": 309,
+      "functional_decisions": 223,
+      "filler_decisions": 86
+    },
+    {
+      "grid": [
+        35,
+        19
+      ],
+      "cell_views": 298,
+      "functional_decisions": 187,
+      "filler_decisions": 111
+    },
+    {
+      "grid": [
+        33,
+        21
+      ],
+      "cell_views": 398,
+      "functional_decisions": 321,
+      "filler_decisions": 77
+    },
+    {
+      "grid": [
+        31,
+        23
+      ],
+      "cell_views": 415,
+      "functional_decisions": 286,
+      "filler_decisions": 129
+    },
+    {
+      "grid": [
+        32,
+        23
+      ],
+      "cell_views": 347,
+      "functional_decisions": 209,
+      "filler_decisions": 138
+    },
+    {
+      "grid": [
+        20,
+        27
+      ],
+      "cell_views": 449,
+      "functional_decisions": 316,
+      "filler_decisions": 133
+    },
+    {
+      "grid": [
+        7,
+        31
+      ],
+      "cell_views": 289,
+      "functional_decisions": 238,
+      "filler_decisions": 51
+    },
+    {
+      "grid": [
+        8,
+        31
+      ],
+      "cell_views": 289,
+      "functional_decisions": 266,
+      "filler_decisions": 23
+    },
+    {
+      "grid": [
+        16,
+        37
+      ],
+      "cell_views": 360,
+      "functional_decisions": 313,
+      "filler_decisions": 47
+    },
+    {
+      "grid": [
+        9,
+        10
+      ],
+      "cell_views": 333,
+      "functional_decisions": 263,
+      "filler_decisions": 70
+    }
+  ],
+  "verified_cell_views": 5086
+}

@@ -1,0 +1,59 @@
+{
+  "raw_tiff_overlap_counts": {
+    "train_val": 0,
+    "train_test": 0,
+    "train_reference": 0,
+    "val_test": 0,
+    "val_reference": 0,
+    "test_reference": 1
+  },
+  "guarded_patch_overlaps_other_split_fields": 0,
+  "inference_only_references": [
+    "90-023754"
+  ],
+  "fields": {
+    "train": {
+      "eligible_before_sampling": 30662,
+      "cells": 18003,
+      "known_changes": 0,
+      "tiles": 129,
+      "types": 235
+    },
+    "val": {
+      "eligible_before_sampling": 2673,
+      "cells": 1941,
+      "known_changes": 0,
+      "tiles": 11,
+      "types": 82
+    },
+    "test": {
+      "eligible_before_sampling": 24780,
+      "cells": 8516,
+      "known_changes": 6,
+      "tiles": 133,
+      "types": 166
+    },
+    "reference": {
+      "eligible_before_sampling": 1,
+      "cells": 1,
+      "known_changes": 0,
+      "tiles": 1,
+      "types": 1
+    }
+  },
+  "sample_cap_per_tile": {
+    "train": 140,
+    "val": 180,
+    "test": 72,
+    "reference": 1
+  },
+  "seed": 48671,
+  "split_context_guard_px": 160,
+  "field_assignment": "Training/validation from old train/val TIFFs; reserve all 24 preexisting blind cards and their six training references. Additional test fields at Chebyshev grid distance >1 from every old training/validation field. Omit conflicting train/val fields. Mandatory references from conflicting train fields are inference-only. All raw TIFF footprints of training, validation and test samples are pairwise disjoint across these three groups. Each selected pair of boxes expanded by 160 native px (clipped to the own TIFF) is checked against every TIFF footprint in other parts in registered MIST coordinates.",
+  "natural_coarse": "Saved x0,y0,x1,y1 from data/full_chip/cells.csv.gz on its assigned tile; these include project preprocessing width trim. No synthetic jitter.",
+  "teacher": "Native ChipSuite functional ROI (Algorithm 3) on same TIFF reconstructed with cached power lines; weak geometric targets, not independent manual annotations. Right/bottom excluded; coordinates in TIFF axes.",
+  "chipsuite_commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "published_positives_verified": 6,
+  "blind_queries": 24,
+  "frozen_card_references": 6
+}

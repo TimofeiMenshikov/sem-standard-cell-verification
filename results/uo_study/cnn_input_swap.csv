@@ -1,0 +1,5 @@
+training,test_input,matched_domain,threshold,case_risk,case_expected_p,case_predicted,case_alarm,all_six_detected,ordinary_UO,ordinary_UO_alerts
+upsampled_control,upsampled_control,True,3.8805124759674072,0.8776695132255554,0.4157506823539734,UM,0,5,1858,2
+upsampled_control,native_detail,False,3.8805124759674072,0.28823617100715637,0.7495845556259155,UO,0,5,1858,28
+native_detail,upsampled_control,False,3.7309083938598633,1.5763428211212158,0.20672976970672607,UM,0,5,1858,17
+native_detail,native_detail,True,3.7309083938598633,1.7563974857330322,0.1726657748222351,UM,0,5,1858,2

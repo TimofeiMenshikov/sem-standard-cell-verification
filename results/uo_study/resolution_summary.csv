@@ -1,0 +1,11 @@
+template_policy,level,positive_alarm,positive_image_error,positive_via_error,positive_n_vias,reference_n_vias,nominal,false_alarms,controls_vias_median,controls_zero_vias,controls_max_via_error
+frozen,native,1,0.052,0.007,16,16,289,0,16.0,0,0.003
+frozen,half,1,0.046,0.007,16,16,289,0,16.0,0,0.003
+frozen,32x64,0,0.03,0.006,16,16,289,1,16.0,1,0.007
+frozen,gds_native,1,0.054,0.008,14,14,289,48,14.0,0,0.011
+frozen,gds_saved_32x64,1,0.027,0.008,15,14,289,9,14.0,6,0.012
+online,native,1,0.052,0.007,16,16,289,0,16.0,0,0.003
+online,half,1,0.047,0.007,16,16,289,0,16.0,0,0.003
+online,32x64,1,0.029,0.007,16,16,289,0,16.0,1,0.006
+online,gds_native,1,0.06,0.008,14,14,289,48,14.0,0,0.011
+online,gds_saved_32x64,1,0.035,0.01,15,14,289,14,14.0,6,0.01

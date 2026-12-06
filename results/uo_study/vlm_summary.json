@@ -1,0 +1,46 @@
+{
+  "reader": "One fresh Codex multimodal agent in this session, no parent conversation",
+  "readers": 1,
+  "blind_material": [
+    "vlm_blind/set1.png",
+    "vlm_blind/set2.png",
+    "vlm_blind/set3.png",
+    "vlm_blind/set4.png"
+  ],
+  "decision_instruction": "In each pair the first panel is a measured cell and the second a reference. Decide whether the pair shows a real structural mismatch accounting for overall shift, contrast and ordinary imaging noise. Use your vision directly, no numerical analysis or detection algorithms. Give a forced binary decision for every pair, integer certainty of mismatch 0\u2013100, and succinct observed visual evidence. Use fixed predeclared cutoff >=50 for yes. There is deliberately no given quota of anomalies.",
+  "protocol": "24 shuffled, numbered native SEM pairs, no class names, no counts of positives, no masks or distances. Visual inspection only. Forced yes/no at a predeclared cutoff of 50 on a subjective 0\u2013100 mismatch scale.",
+  "population": "All six known changes, plus three ordinary cells per change matched on GDS type and orientation. Enriched pilot on a single die.",
+  "positive": 6,
+  "nominal": 18,
+  "found": 5,
+  "false_alarms": 7,
+  "uo_alarm": 0,
+  "uo_certainty_of_mismatch": 3,
+  "same_24_pairs": {
+    "alarm": {
+      "found": 5,
+      "false_alarms": 7,
+      "uo_alarm": 0
+    },
+    "yolo_geometry": {
+      "found": 5,
+      "false_alarms": 7,
+      "uo_alarm": 0
+    },
+    "native_frozen": {
+      "found": 6,
+      "false_alarms": 0,
+      "uo_alarm": 1
+    },
+    "expanded_combined": {
+      "found": 5,
+      "false_alarms": 0,
+      "uo_alarm": 0
+    },
+    "hybrid": {
+      "found": 6,
+      "false_alarms": 0,
+      "uo_alarm": 1
+    }
+  }
+}

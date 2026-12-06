@@ -1,0 +1,8 @@
+method,cell_id,supported,score,flag
+original_cnn,90-283878,False,,
+expanded_cnn,90-283878,True,3.2253236770629883,False
+original_pair_single,90-283878,False,,
+original_pair_multi,90-283878,False,,
+expanded_pair_single,90-283878,True,10.851272583007812,True
+expanded_pair_multi,90-283878,True,9.769063949584961,True
+expanded_combined,90-283878,True,0.5517874979813435,True

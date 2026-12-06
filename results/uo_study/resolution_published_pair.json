@@ -1,0 +1,26 @@
+{
+  "source": "data/raw/puschner-preprint.pdf",
+  "pdf_sha256": "50fbe8635444998ef06f6261b643d4fb33bb1e3a8f59c822a2c33cf8dddf8b64",
+  "page": 17,
+  "appendix": "A.1",
+  "pair": 3,
+  "rasters": {
+    "observed": {
+      "pdf_xref": 110,
+      "raw_uint8_sha256": "3526072e7bb9c650f30e43d90b21357c3bd43820eab7059e2d977d9aab1e2c62",
+      "shape_hw": [
+        289,
+        186
+      ]
+    },
+    "online": {
+      "pdf_xref": 111,
+      "raw_uint8_sha256": "1bf8eb3691d5ccc30f855fab45c71259dc5213e2c34743bebe450b87a2eff916",
+      "shape_hw": [
+        289,
+        186
+      ]
+    }
+  },
+  "note": "The authors' lower reference image is the online reference. The frozen reference is an independent training example."
+}

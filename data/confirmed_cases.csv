@@ -1,0 +1,8 @@
+cell_id,expected_gds_type,split,tile,change_kind,origin_x_um,origin_y_um,daft_index,appendix_panel,paper_patch_x,paper_patch_y,paper_patch_width,paper_patch_height,max_pixel_error,source_paper,source_daft
+90-153058,SW,external,Tile_012-011-000000_0-000.s0001_e00.tif,functional,479.2,1501.9,224,2,2321,3287,186,152,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-306618,TW,external,Tile_011-038-000000_0-000.s0001_e00.tif,functional,393.24,292.3,406,1,1662,605,186,198,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-330522,UO,external,Tile_018-038-000000_0-000.s0001_e00.tif,functional,739.32,272.14,312,3,3458,2726,186,289,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-032402,UY,external,Tile_026-012-000000_0-000.s0001_e00.tif,functional,1096.32,1476.7,407,4,264,1995,186,243,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-402296,HO,external,Tile_030-029-000000_0-000.s0001_e00.tif,functional,1255.08,687.94,336,5,2107,446,186,198,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-449399,TS,external,Tile_038-035-000000_0-000.s0001_e00.tif,functional,1629.72,403.18,449,6,3189,1892,185,175,0,https://eprint.iacr.org/2022/1720,https://doi.org/10.5281/zenodo.19565490
+90-283878,FILL_TU,test,Tile_011-030-000000_0-000.s0001_e00.tif,filler,426.0,665.26,,1,613,3191,137,682,0,https://eprint.iacr.org/2022/1720,

@@ -1,0 +1,67 @@
+{
+  "scope": "24 previously studied native pairs (six confirmed functional mismatches, 18 nominal positions), one 90 nm die",
+  "protocol": "For every arm, crop both the query and its fixed training reference on original TIFFs. No cell resizing or model-specific threshold. Keep upstream grayscale/via sweep and thresholds; reconstruct native boxed decisions independently of labels.",
+  "interpretation": "The native matching sweep assumes the protocol's 30-pixel vertical context on either side. The initial-box arm measures these unchanged settings applied to a shorter GDS crop.",
+  "thresholds": {
+    "grayscale_strictly_greater": 0.123,
+    "via_strictly_greater": 0.006
+  },
+  "chipsuite_commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "methods": {
+    "project_gds": {
+      "found": 2,
+      "positives": 6,
+      "false_alarms": 1,
+      "ordinary": 18,
+      "uo_alarm": 1,
+      "uo_query_contacts": 14,
+      "uo_reference_contacts": 14,
+      "uo_image_error": 0.054,
+      "uo_via_error": 0.008
+    },
+    "train_median": {
+      "found": 6,
+      "positives": 6,
+      "false_alarms": 0,
+      "ordinary": 18,
+      "uo_alarm": 1,
+      "uo_query_contacts": 16,
+      "uo_reference_contacts": 16,
+      "uo_image_error": 0.051,
+      "uo_via_error": 0.007
+    },
+    "brightness": {
+      "found": 6,
+      "positives": 6,
+      "false_alarms": 0,
+      "ordinary": 18,
+      "uo_alarm": 1,
+      "uo_query_contacts": 16,
+      "uo_reference_contacts": 16,
+      "uo_image_error": 0.052,
+      "uo_via_error": 0.007
+    },
+    "catboost": {
+      "found": 6,
+      "positives": 6,
+      "false_alarms": 0,
+      "ordinary": 18,
+      "uo_alarm": 1,
+      "uo_query_contacts": 16,
+      "uo_reference_contacts": 16,
+      "uo_image_error": 0.052,
+      "uo_via_error": 0.007
+    },
+    "chipsuite": {
+      "found": 6,
+      "positives": 6,
+      "false_alarms": 0,
+      "ordinary": 18,
+      "uo_alarm": 1,
+      "uo_query_contacts": 16,
+      "uo_reference_contacts": 16,
+      "uo_image_error": 0.052,
+      "uo_via_error": 0.007
+    }
+  }
+}

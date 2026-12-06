@@ -1,0 +1,42 @@
+{
+  "external": {
+    "total": 3481,
+    "functional": 1607,
+    "functional_scored": 1458,
+    "n_tiles": 6
+  },
+  "seed": 42,
+  "min_train": 10,
+  "target_recall": 0.9,
+  "scenario_prior": 0.01,
+  "n_cells": 28299,
+  "classes": 61,
+  "all_classes": 231,
+  "trained_rows": 13141,
+  "split_counts": {
+    "train": 13453,
+    "test": 8587,
+    "val": 6259
+  },
+  "tiles": {
+    "test": 18,
+    "train": 30,
+    "val": 12
+  },
+  "n_validation_scored": 6058,
+  "n_test_scored": 8178,
+  "n_test_recognition": 8178,
+  "n_test_trained_types_present": 52,
+  "n_validation_pairs": 4548,
+  "n_test_pairs": 5837,
+  "n_test_functional_pairs": 2693,
+  "selected": "cell_cnn",
+  "baseline": "template_sqdiff_shift",
+  "matched_bootstrap": {
+    "delta_fpr": -0.26863114613671407,
+    "low": -0.3650267714953176,
+    "high": -0.18692872633342872,
+    "tiles": 18,
+    "replicates": 1000
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "https://github.com/emsec/ChipSuite/blob/323f2b565e3bc168e266d7593d0f3fc6f6990afe/run_90nm_demo.py",
+  "mode": "fill",
+  "algorithm": "Algorithm2",
+  "tile": "Tile_011-030-000000_0-000.s0001_e00.png",
+  "grid_xy": [
+    29,
+    10
+  ],
+  "pixels_wh": [
+    4096,
+    4096
+  ],
+  "checked_fillers": 101,
+  "flagged_candidates": 1,
+  "ground_truth_used_by_detector": false,
+  "image_edges": [
+    [
+      23118,
+      27288
+    ],
+    [
+      141220,
+      27474
+    ],
+    [
+      141051,
+      145519
+    ],
+    [
+      22950,
+      145322
+    ]
+  ],
+  "gds_transform": "R90",
+  "settings": {
+    "filler_optimal_repeat": 27,
+    "filler_score_threshold": 0.98,
+    "blur_value_x": 11,
+    "blur_value_y": 11,
+    "blur_halved": true,
+    "adaptive_gaussian_threshold": 11,
+    "adaptive_gaussian_const": -4,
+    "erode_iter": 2,
+    "dilate_iter": 3,
+    "min_via_radius": 4,
+    "max_via_radius": 15,
+    "min_variance": 202,
+    "min_correlation": 0.6,
+    "num_vias": 1,
+    "cx1": 35,
+    "cy1": 30,
+    "cx2": 35,
+    "cy2": 20
+  },
+  "python": "3.10.20",
+  "dependencies": {
+    "numpy": "1.23.0",
+    "gdspy": "1.6.11",
+    "imutils": "0.5.4",
+    "opencv-python-headless": "4.6.0.66"
+  },
+  "input_sha256": {
+    "90nm.gds": "525c5422940b8e4f4689f166b85c0c22d5990a3f26b5d58e5aaa793295598496",
+    "img-global-positions-0.txt": "d89bfc40fd5d640054f5db8752d839413079d93f05e3186ec9e7da67c9ac011d",
+    "tiles/Tile_011-030-000000_0-000.s0001_e00.png": "ebdc22f5709093fa60d42596432e469d1853a530044ddfd23e38b83c6e4e12d3"
+  },
+  "headless_changes": "Skip final interactive box overlay. Record original per-cell decisions.",
+  "paper_confirmation": {
+    "source": "https://eprint.iacr.org/2022/1720",
+    "pdf_sha256": "50fbe8635444998ef06f6261b643d4fb33bb1e3a8f59c822a2c33cf8dddf8b64",
+    "location": "Appendix A.1, p. 17, first observed filler replacement, PDF object 98",
+    "candidate_id": "29_10_0",
+    "cell_id": "90-283878",
+    "identical_pixels": 93434,
+    "max_pixel_error": 0,
+    "row_major_uint8_sha256": "7b73888bdd0362b4541c3c20d161d4d38dce0fb7a8ec4531a33fa6ae7c6cceb5"
+  }
+}

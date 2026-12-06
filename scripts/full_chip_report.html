@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка всех ячеек кристалла 90 нм</title>
+<style>
+:root{color-scheme:light;--ink:#172425;--muted:#415856;--accent:#116d52;--line:#c3d4ca;--paper:#fbfcf8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 "Inter",system-ui,sans-serif}
+main{width:min(1200px,100%);margin:0 auto;padding:42px clamp(16px,4vw,54px) 68px}header{max-width:880px}
+h1,h2{line-height:1.13;text-wrap:balance}h1{font-size:clamp(32px,5.1vw,58px);letter-spacing:-.043em;font-weight:650;margin:0 0 16px}
+h2{font-size:1.4rem;margin:32px 0 10px}p{margin:7px 0 12px}a{color:var(--accent);text-underline-offset:2px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;padding:13px 0}label{font-size:.84rem;color:var(--muted)}
+select{display:block;color:var(--ink);background:white;border:1px solid #9aafa0;border-radius:4px;padding:7px 9px;margin-top:3px;font:inherit;max-width:100%}
+.scroll{overflow-x:auto;border-bottom:1px solid var(--line);margin:9px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{font-size:.88rem;text-align:right;padding:8px 11px;border-bottom:1px solid var(--line);vertical-align:middle}
+thead th{font-size:.78rem;color:#324e42;background:#e6efe6;line-height:1.17}
+th:first-child,td:first-child{text-align:left}tbody th{font-weight:550;min-width:170px}tbody tr:hover{background:#edf4e9}
+.small{color:var(--muted);font-size:.9rem}.note{border-left:3px solid var(--accent);padding-left:12px}
+.method{max-width:850px}details{margin-top:20px}summary{cursor:pointer;font-weight:600}
+@media print{main{padding:0}.controls{display:none}header{max-width:100%}tr{break-inside:avoid}.scroll{overflow:visible}}
+</style></head>
+<body><main><header><h1>Проверка всех ячеек кристалла 90 нм</h1>
+<p>Для каждой из <strong>__COUNT__</strong> позиций GDS получено изображение с реального кристалла. Сравнение охватывает функциональные ячейки и заполнители. На переключателях ниже можно выбрать участок, тип задачи и общий набор ячеек.</p></header>
+<h2>Сколько подмен найдено и сколько тревог оказались ложными</h2>
+<div class="controls">
+<label>Задача<select id="task"><option value="functional">Функциональные ячейки</option><option value="filler">Заполнители</option></select></label>
+<label>Участок<select id="area"><option value="fresh">Вне обучения и валидации</option><option value="all">Весь кристалл</option><option value="new_area">Вне всех прежних выборок</option></select></label>
+<label>Какие ячейки сравниваем<select id="support"><option value="common">Общие для выбранных методов</option><option value="own">Все доступные каждому методу</option><option value="paired_native_frozen">Общие для каждой пары с ChipSuite</option></select></label></div>
+<p class="small" id="denom" aria-live="polite"></p>
+<div class="scroll"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<p class="small">Ложная тревога — подозрение на позицию, для которой в эксперименте не задавали подмену. Пропущенная ячейка без подходящего эталона исключена из знаменателя. В столбце «Найдено» знаменатель — число известных подмен, которые метод смог проверить.</p>
+<details id="figure"><summary>Показать график для функциональных ячеек вне обучения и валидации</summary><a href="sem-full-chip-comparison.png"><img src="sem-full-chip-comparison.png" alt="Число обнаруженных подмен и ложных тревог у восьми методов на общей выборке" style="width:100%;height:auto"></a></details>
+<h2>Известные подмены</h2>
+<div class="controls"><label>Решения метода<select id="case_method"></select></label></div>
+<div class="scroll"><table><thead><tr><th>Ячейка</th><th>Ожидалось по GDS</th><th>Вне обучения и валидации</th><th>Рабочий порог</th><th>Место среди проверенных ячеек этого вида на всём чипе</th></tr></thead><tbody id="cases"></tbody></table></div>
+<section class="method"><h2>Что получилось у ChipSuite на всём кристалле</h2>
+<p>Штатный обход дал решение для 218 878 функциональных ячеек. На одном выбранном кадре каждого физического экземпляра он обнаружил 6 подмен и дал 115 ложных тревог. Если сохранить тревогу при срабатывании на любом из перекрывающихся кадров и затем объединить повторы, получится 135 обычных подозрительных позиций. Авторы указывают 136, причина расхождения в одну позицию осталась открытой.</p>
+<p>Из 230 888 заполнителей ChipSuite оценил 74 161. Его штатная обрезка сверху и снизу целиком убирает изображение для двух самых узких типов. Среди проверенных заполнителей исходный алгоритм нашёл 4 из 4 подмен при нуле ложных тревог.</p>
+<p>Узнать, как меняется объём ручной проверки, можно по <a href="../results/full_chip/review_queue_summary.csv">рангам подмен в очереди тревог ChipSuite</a>.</p>
+<h2>Как читать результат</h2>
+<p>На __FIELDS__ основных полях съёмки мы выбрали по одному изображению каждого физического экземпляра. Для __STITCHED__ ячеек вырезку пришлось собрать из перекрывающихся кадров. Нейросети получили вырезки 32 × 64 пикселя. ChipSuite работал с исходным разрешением, коррекцией по линиям питания и опубликованными порогами.</p>
+<p>В графе «Вне обучения и валидации» __FRESH__ ячеек. Их рамки не пересекаются с областями, на которых сети обучали или выбирали пороги, с запасом 10 пикселей. Сюда входят шесть ранее проверенных функциональных подмен. В графе «Вне всех прежних выборок» остались только новые позиции. В этой части кристалла нет ни одной из шести функциональных подмен.</p>
+<p>Обычная CNN выдаёт вероятности типов из своего словаря. Парная сеть сравнивает снимок с эталонами ожидаемого типа из GDS. В варианте с отдельным эталоном своя фотография всегда исключена. Когда в обучающем банке нет образца, можно использовать другой экземпляр того же типа на этом чипе. Это отдельный режим проверки по самому образцу. У 90 типов на всём чипе есть только один экземпляр.</p>
+<p>В GDS из опубликованного архива мы насчитали 222 962 функциональные ячейки и 230 888 заполнителей по метке FILL_. В таблице 1 первичной статьи указано 222 963 и 230 887 при одинаковом общем числе 453 850. Все измерения здесь привязаны к конкретным позициям нашего GDS.</p>
+<p>На 90 нм авторы внесли шесть замен функционального типа и четыре замены с участием заполнителей в файл топологии после изготовления чипа. Все десять позиций проверены по опубликованным снимкам. Для многоклассовых и парных сетей взяты прежние рабочие пороги. Их выбирали на валидации, где реальным вырезкам назначали альтернативный ожидаемый тип того же размера. Для сети заполнителей использовали 99-й перцентиль оценки среди обычных валидационных заполнителей. Параметры ChipSuite авторы настроили для этого кристалла. В отдельном столбце полной таблицы рассчитано число ложных тревог у непрерывного детектора, если снизить или повысить его порог ровно до самой слабой из известных подмен. Это ретроспективная оценка.</p>
+<p><a href="../results/full_chip/comparison.csv">Сводная таблица CSV</a> · <a href="../results/full_chip/cell_decisions.csv.gz">Решения по всем ячейкам</a> · <a href="../results/full_chip/known_cases.csv">Ранги известных подмен</a> · <a href="https://doi.org/10.17617/3.396Q7I">Набор Edmond</a> · <a href="https://eprint.iacr.org/2022/1720">Исходная статья ChipSuite</a></p></section>
+</main><script type="application/json" id="data">__RECORDS__</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const byId=id=>document.getElementById(id);
+const fmt=x=>x===null?'—':Number(x).toLocaleString('ru-RU',{maximumFractionDigits:2});
+const names=data.methods;
+const caseSelect=byId('case_method');
+for(const [id,title] of Object.entries(names)){caseSelect.add(new Option(title,id));}
+caseSelect.value='expanded_pair_multi';
+function render(){
+  const task=byId('task').value, area=byId('area').value, support=byId('support').value;
+  const rows=data.rows.filter(r=>r.task===task&&r.area===area&&r.support===support);
+  const headers=['Метод','Оценено ячеек','Найдено подмен','Ложные тревоги','Ложных на 10 000 обычных'];
+  if(support==='paired_native_frozen') headers.push('ChipSuite на тех же ячейках, найдено / ложных');
+  byId('head').innerHTML='<tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr>';
+  byId('body').replaceChildren();
+  for(const id of Object.keys(names)){
+    const r=rows.find(x=>x.method===id);if(!r)continue;
+    const tr=document.createElement('tr');
+    const vals=[names[id],fmt(r.scored),fmt(r.tp)+' / '+fmt(r.positives_scored),fmt(r.fp),fmt(r.fp_per_10000)];
+    if(support==='paired_native_frozen')vals.push(fmt(r.baseline_tp_on_same)+' / '+fmt(r.baseline_fp_on_same));
+    vals.forEach((v,i)=>{const c=document.createElement(i===0?'th':'td');c.textContent=v;tr.append(c);});byId('body').append(tr);
+  }
+  const r=rows[0];byId('denom').textContent=r?'В выбранной области '+fmt(r.universe)+' ячеек и '+fmt(r.known_in_area)+' известных подмен.':'';
+  byId('figure').hidden=!(task==='functional'&&area==='fresh'&&support==='common');
+  if(task==='functional'&&caseSelect.value==='filler_cnn')caseSelect.value='expanded_pair_multi';
+  const cases=data.cases.filter(c=>c.task===task&&c.method===caseSelect.value);
+  byId('cases').replaceChildren();
+  for(const c of cases){const tr=document.createElement('tr');const no=c.flag===null;const low=Number(c.rank_min),high=Number(c.rank_max);
+    for(const v of [c.cell_id,c.cell_type,c.fresh===1?'Да':'Нет',no?'Вне охвата':(Number(c.flag)===1?'Тревога':'Пропуск'),no?'—':(low===high?fmt(low):fmt(low)+'–'+fmt(high))]){
+      const cell=document.createElement('td');cell.textContent=v;tr.append(cell);
+    }byId('cases').append(tr);
+  }
+}
+document.querySelectorAll('select').forEach(s=>s.addEventListener('change',render));render();
+</script></body></html>

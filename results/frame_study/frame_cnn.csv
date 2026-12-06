@@ -1,0 +1,4 @@
+framing,all_test_frames,unsupported_types_instances,ordinary,known_changes,found,false_alarms,nominal_type_accuracy,uo_alarm,uo_predicted_type,uo_expected_probability,fixed_risk_threshold
+project_gds,8516,127,8383,6,5,42,0.9253250626267446,0,UO,0.9212581515312195,4.51486873626709
+catboost,8516,127,8383,6,4,351,0.7900512942860551,0,UM,0.35414013266563416,4.51486873626709
+chipsuite,8516,127,8383,6,4,362,0.7901705833233926,0,UM,0.35414013266563416,4.51486873626709

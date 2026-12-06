@@ -1,0 +1,7 @@
+method,eligible,positives,negatives,tp,fp
+expanded_cnn,92,1,91,0,0
+expanded_pair_single,92,1,91,1,0
+expanded_pair_multi,92,1,91,1,0
+expanded_combined,92,1,91,1,0
+original_binary_cnn,92,1,91,1,0
+chipsuite_fill,92,1,91,1,0

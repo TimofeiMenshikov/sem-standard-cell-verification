@@ -1,0 +1,9 @@
+{
+  "scope": "Preselected 24 comparison pairs on the same die; enriched sample. Direct uncalibrated transfer of a UO R180 operating threshold to all expected types.",
+  "confidence": 0.35,
+  "geometry_threshold_px": 4.4600372314453125,
+  "TP": 5,
+  "FP": 7,
+  "TN": 11,
+  "FN": 1
+}

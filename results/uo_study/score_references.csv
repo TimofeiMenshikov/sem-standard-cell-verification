@@ -1,0 +1,13 @@
+method,cell_id,tile,ref_rank,case_to_reference_mismatch_logit
+original_pair_multi,90-062265,Tile_026-016-000000_0-000.s0001_e00.tif,1,-2.6239913
+original_pair_multi,90-098036,Tile_036-016-000000_0-000.s0001_e00.tif,2,-2.1803906
+original_pair_multi,90-057212,Tile_026-013-000000_0-000.s0001_e00.tif,3,-2.191992
+original_pair_multi,90-070088,Tile_026-019-000000_0-000.s0001_e00.tif,4,-4.1069074
+expanded_pair_multi,90-335214,Tile_020-038-000000_0-000.s0001_e00.tif,1,-0.8707842
+expanded_pair_multi,90-437636,Tile_024-038-000000_0-000.s0001_e00.tif,2,-0.7477976
+expanded_pair_multi,90-333814,Tile_022-038-000000_0-000.s0001_e00.tif,3,-0.8225639
+expanded_pair_multi,90-436987,Tile_026-038-000000_0-000.s0001_e00.tif,4,-0.5229474
+expanded_pair_multi,90-317026,Tile_023-036-000000_0-000.s0001_e00.tif,5,-0.5542489
+expanded_pair_multi,90-332021,Tile_015-038-000000_0-000.s0001_e00.tif,6,-0.9501003
+expanded_pair_multi,90-305517,Tile_013-038-000000_0-000.s0001_e00.tif,7,-1.0240273
+expanded_pair_multi,90-349348,Tile_038-028-000000_0-000.s0001_e00.tif,8,-0.9178498

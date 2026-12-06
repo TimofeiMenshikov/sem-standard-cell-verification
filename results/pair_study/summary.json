@@ -1,0 +1,24 @@
+{
+  "coverage": {
+    "training_old": 13453,
+    "training_extra": 61190,
+    "classes_old": 61,
+    "classes_expanded": 116,
+    "test_count": 8587,
+    "test_scored": 8478,
+    "test_scored_old": 8178,
+    "accuracy_expanded": 0.918013448153828,
+    "macro_f1_expanded": 0.7587307062947944,
+    "accuracy_expanded_old_cohort": 0.9223526534605038,
+    "expanded_test_pairs": 6069,
+    "original_test_pairs": 5837
+  },
+  "validation_pairs": 4548,
+  "matched90_delta_pair_minus_cnn": {
+    "delta_fpr": 0.0006852835360630461,
+    "low": -0.0007775484884289558,
+    "high": 0.002729806647033722,
+    "tiles": 18,
+    "replicates": 1000
+  }
+}

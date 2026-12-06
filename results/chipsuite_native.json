@@ -1,0 +1,131 @@
+{
+  "commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "seed": 42,
+  "per_tile_cap": 30,
+  "planned_functional_pairs": {
+    "test": 2561,
+    "val": 2172
+  },
+  "with_native_crop_and_both_oriented_templates": {
+    "test": 2327,
+    "val": 2007,
+    "physical": 1468
+  },
+  "scored": {
+    "physical": 1468,
+    "test": 528,
+    "val": 360
+  },
+  "training_templates": 415,
+  "val_threshold": 0.16666666666666666,
+  "published_settings_from_run_90nm_std": {
+    "set_html_output": [
+      "90nm_std_to_std.html"
+    ],
+    "set_correlation_value": [
+      0.123
+    ],
+    "set_via_correlation_value": [
+      0.006
+    ],
+    "set_bsz": [
+      10
+    ],
+    "set_blur_values": [
+      11,
+      11,
+      true
+    ],
+    "set_adaptive_threshold_values": [
+      11,
+      -4
+    ],
+    "set_erode_dilate_values": [
+      2,
+      3
+    ],
+    "set_via_values": [
+      4,
+      15,
+      202,
+      0.6,
+      1
+    ],
+    "prepare": [],
+    "set_cell_crop": [
+      15,
+      -30,
+      5,
+      -30
+    ]
+  },
+  "published_rule": "image_error > 0.123 or via_error > 0.006; equality passes",
+  "template_policy": "First complete non-filler crop in training tile/placement order per type and original GDS orientation. Test and external crops are never templates.",
+  "image_input": "Native full-resolution grayscale TIFF, ChipSuite GDS/MIST registration, power-line correction and cropping, frozen training references. No 32x64 resizing.",
+  "direct_checks": {
+    "direct_check_nominal": 1503,
+    "direct_check_counterfactual": 35
+  },
+  "val": {
+    "published": {
+      "fp": 0,
+      "tp": 212,
+      "n_pairs": 360,
+      "fpr": 0.0,
+      "recall": 0.5888888888888889
+    },
+    "val_tuned": {
+      "fp": 247,
+      "tp": 334,
+      "n_pairs": 360,
+      "fpr": 0.6861111111111111,
+      "recall": 0.9277777777777778
+    },
+    "auroc": 0.8649768518518519,
+    "ap_balanced": 0.904766475114509
+  },
+  "test": {
+    "published": {
+      "fp": 0,
+      "tp": 361,
+      "n_pairs": 528,
+      "fpr": 0.0,
+      "recall": 0.6837121212121212
+    },
+    "val_tuned": {
+      "fp": 437,
+      "tp": 508,
+      "n_pairs": 528,
+      "fpr": 0.8276515151515151,
+      "recall": 0.9621212121212122
+    },
+    "auroc": 0.9071718606519744,
+    "ap_balanced": 0.9387118701113664
+  },
+  "physical": {
+    "known_positive": 6,
+    "positive_scored": 6,
+    "nominal_eligible": 1601,
+    "nominal_scored": 1462,
+    "published_tp": 6,
+    "published_fp": 0,
+    "val_tuned_tp": 6,
+    "val_tuned_fp": 1050,
+    "unscored_known_positive": [],
+    "status": {
+      "scored": 1468,
+      "no_oriented_train_template": 91,
+      "no_native_crop": 48
+    },
+    "coverage": {
+      "eligible_functional_inputs": 1607,
+      "selected_external_tiles": 6,
+      "missing_native_roi_after_upstream_edge_or_powerline_filter": 48,
+      "registered_native_inputs": 1559,
+      "missing_train_reference_any_orientation": 47,
+      "type_trained_but_requested_orientation_missing": 44,
+      "registered_inputs_with_exact_template": 1468
+    },
+    "published_direct_checks": 1468
+  }
+}

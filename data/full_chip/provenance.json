@@ -1,0 +1,31 @@
+{
+  "gds_placements": 453850,
+  "source": "https://doi.org/10.17617/3.396Q7I",
+  "archive_id": 199836,
+  "real_sem_cells": 453850,
+  "primary_fields": 1087,
+  "stitched_crops": 1611,
+  "shape": [
+    453850,
+    32,
+    64
+  ],
+  "dtype": "uint8",
+  "all_three_previous_corpora_match_byte_for_byte": true,
+  "margin_for_heldout_px": 10,
+  "cells.csv.gz_sha256": "3775fc9d1e274cb55cb4131f17a294913f07b1b9e2e733f521e0d6cb44792983",
+  "images.npy_sha256": "6c8211653800fcf3a40e85311e7c09d49c0fc18b2fc1447550c42270f17f5a6b",
+  "tiles.csv_sha256": "5a4f9e5a2c1bdf7bc2e6f223300203d091fa11b97dc869782bc352a0731b73b9",
+  "source_tiles_crc32_checked": 1116,
+  "confirmed_functional_changes": 6,
+  "confirmed_filler_changes": 4,
+  "all_crops_have_signal": true,
+  "all_gds_ids_accounted_for": true,
+  "independent_placements": 353746,
+  "independent_functional": 172283,
+  "independent_fillers": 181463,
+  "process_nm": 90,
+  "physical_chips": 1,
+  "license": "CC BY 4.0",
+  "confirmed_fillers.csv_sha256": "ab7b6b151f97364fbf5e08a21205a69e5845d8f243944b6c1d6f9d67de4c9132"
+}

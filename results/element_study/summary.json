@@ -1,0 +1,91 @@
+{
+  "position_threshold": 1.728004629623454,
+  "training_cells": 71,
+  "validation_cells": 47,
+  "stable_sites": 16,
+  "limits": {
+    "position_score": 1.728004629623454,
+    "simple_max_px": 1.9486213074889707,
+    "missing": 0.0,
+    "extra": 5.0
+  },
+  "methods": {
+    "rms_alarm": {
+      "original_test": {
+        "found": 0,
+        "known": 1,
+        "false_alarms": 0,
+        "ordinary": 34
+      },
+      "extra": {
+        "found": 0,
+        "known": 0,
+        "false_alarms": 0,
+        "ordinary": 26
+      },
+      "all_test": {
+        "found": 0,
+        "known": 1,
+        "false_alarms": 0,
+        "ordinary": 60
+      }
+    },
+    "simple_alarm": {
+      "original_test": {
+        "found": 1,
+        "known": 1,
+        "false_alarms": 1,
+        "ordinary": 34
+      },
+      "extra": {
+        "found": 0,
+        "known": 0,
+        "false_alarms": 0,
+        "ordinary": 26
+      },
+      "all_test": {
+        "found": 1,
+        "known": 1,
+        "false_alarms": 1,
+        "ordinary": 60
+      }
+    },
+    "element_alarm": {
+      "original_test": {
+        "found": 1,
+        "known": 1,
+        "false_alarms": 1,
+        "ordinary": 34
+      },
+      "extra": {
+        "found": 0,
+        "known": 0,
+        "false_alarms": 0,
+        "ordinary": 26
+      },
+      "all_test": {
+        "found": 1,
+        "known": 1,
+        "false_alarms": 1,
+        "ordinary": 60
+      }
+    }
+  },
+  "uo": {
+    "cell_id": "90-330522",
+    "split": "test",
+    "known_change": 1,
+    "tile": "Tile_018-038-000000_0-000.s0001_e00.tif",
+    "position_score": 9.211222774420325,
+    "simple_max_px": 8.98267777447237,
+    "missing": 0,
+    "extra": 0,
+    "rms": 3.5163118839263916,
+    "extra_points_xy": "[]",
+    "position_alarm": 1,
+    "presence_alarm": 0,
+    "element_alarm": 1,
+    "simple_alarm": 1,
+    "rms_alarm": 0
+  }
+}

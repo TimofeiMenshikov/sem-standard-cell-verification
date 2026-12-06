@@ -1,0 +1,21 @@
+detector,area,ranking,queue_count,true_alarms,false_alarms,missing_neural_scores,reviewed_until_all_six,normal_reviewed_until_all_six,observed_ranks
+online,all,native_scan_order,121,6,115,,22,16,1 2 5 8 9 22
+online,all,expanded_cnn,121,6,115,1,103,97,30 55 58 62 78 103
+online,all,expanded_pair_multi,121,6,115,1,115,109,18 19 20 51 54 115
+online,all,expanded_combined,121,6,115,1,115,109,14 46 60 63 66 115
+online,all,peer_pair,121,6,115,0,115,109,18 19 20 51 54 115
+online,fresh,native_scan_order,113,6,107,,17,11,1 2 5 8 9 17
+online,fresh,expanded_cnn,113,6,107,1,100,94,28 52 55 59 75 100
+online,fresh,expanded_pair_multi,113,6,107,1,108,102,18 19 20 50 53 108
+online,fresh,expanded_combined,113,6,107,1,108,102,13 43 57 60 63 108
+online,fresh,peer_pair,113,6,107,0,108,102,18 19 20 50 53 108
+frozen,all,native_scan_order,123,6,117,,19,13,1 2 5 8 9 19
+frozen,all,expanded_cnn,123,6,117,1,108,102,30 56 59 63 80 108
+frozen,all,expanded_pair_multi,123,6,117,1,116,110,19 20 21 53 56 116
+frozen,all,expanded_combined,123,6,117,1,116,110,14 46 61 65 68 116
+frozen,all,peer_pair,123,6,117,0,116,110,19 20 21 53 56 116
+frozen,fresh,native_scan_order,117,6,111,,16,10,1 2 5 8 9 16
+frozen,fresh,expanded_cnn,117,6,111,1,105,99,28 53 56 60 77 105
+frozen,fresh,expanded_pair_multi,117,6,111,1,111,105,19 20 21 52 55 111
+frozen,fresh,expanded_combined,117,6,111,1,111,105,13 43 58 62 65 111
+frozen,fresh,peer_pair,117,6,111,0,111,105,19 20 21 52 55 111

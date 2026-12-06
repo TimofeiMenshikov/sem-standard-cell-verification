@@ -1,0 +1,7 @@
+cell_id,expected,extra_tested,extra_native_alarms,extra_via_alarms,neural_ensemble,native_train_reference,union,intersection,primary_via_only,primary_image_only,primary_via_or_neural_confirmed_image,native_alarm_confirmed_by_other_fields,either_alarm_confirmed_by_other_fields,both_or_disagreement_confirmed_by_other_fields,both_or_disagreement_confirmed_by_other_via_masks
+90-032402,UY,3,3,0,1,1,1,1,0,1,1,1,1,1,1
+90-153058,SW,3,3,3,1,1,1,1,1,1,1,1,1,1,1
+90-306618,TW,3,3,0,1,1,1,1,0,1,1,1,1,1,1
+90-330522,UO,3,3,3,0,1,1,0,1,0,1,1,1,1,1
+90-402296,HO,3,3,0,1,1,1,1,0,1,1,1,1,1,1
+90-449399,TS,3,3,3,1,1,1,1,1,1,1,1,1,1,1

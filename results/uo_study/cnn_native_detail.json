@@ -1,0 +1,30 @@
+{
+  "arm": "native_detail",
+  "input_hw": [
+    64,
+    128
+  ],
+  "training": 74072,
+  "validation": 6204,
+  "validation_pairs": 4548,
+  "seed": 42,
+  "selected_epoch": 14,
+  "epochs_run": 19,
+  "threshold": 3.7309083938598633,
+  "functional_positive": 6,
+  "functional_nominal": 168664,
+  "excluded_mosaic_functional_scored": 692,
+  "tp": 5,
+  "fp": 1411,
+  "type_accuracy_nominal": 0.9050360480007589,
+  "case_risk": 1.7563974857330322,
+  "case_gds_probability": 0.17266577564986726,
+  "case_alarm": false,
+  "case_top": {
+    "UM": 0.7322712540626526,
+    "UO": 0.1726657748222351,
+    "AM": 0.030870141461491585,
+    "WA": 0.010598701424896717,
+    "TE": 0.009022648446261883
+  }
+}

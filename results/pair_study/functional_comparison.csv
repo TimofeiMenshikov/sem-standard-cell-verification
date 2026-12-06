@@ -1,0 +1,17 @@
+cohort,method,positive,negative,tp,fp,auroc,fp_at_all_six
+common,original_cnn,6,1404,5,6,0.9909781576448242,69
+all_supported,original_cnn,6,1452,5,8,0.9902433425160696,73
+common,expanded_cnn,6,1404,5,5,0.9393399810066477,509
+all_supported,expanded_cnn,6,1564,5,10,0.9342497868712702,614
+common,original_pair_single,6,1404,5,41,0.8847340930674265,970
+all_supported,original_pair_single,6,1452,5,43,0.8847566574839303,1003
+common,original_pair_multi,6,1404,5,14,0.8967236467236468,864
+all_supported,original_pair_multi,6,1452,5,16,0.8962350780532599,897
+common,expanded_pair_single,6,1404,5,10,0.9726970560303894,230
+all_supported,expanded_pair_single,6,1564,5,11,0.9727195225916453,256
+common,expanded_pair_multi,6,1404,5,4,0.9788698955365622,176
+all_supported,expanded_pair_multi,6,1564,5,7,0.9790068201193521,195
+common,expanded_combined,6,1404,5,3,0.9624881291547959,316
+all_supported,expanded_combined,6,1564,5,6,0.960464620630861,371
+common,chipsuite_published,6,1404,6,0,1.0,0
+all_supported,chipsuite_published,6,1462,6,0,1.0,0

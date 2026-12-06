@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+*.pyc
+tmp/
+.cache/
+data/raw/
+.DS_Store
+.ruff_cache/
+.env
+.env.*
+data/expanded/train_extra.npz
+data/full_chip/images.npy
+data/full_chip/ready/
+*.ready
+output/*.zip

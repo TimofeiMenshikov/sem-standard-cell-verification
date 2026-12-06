@@ -1,0 +1,10 @@
+method,positives,negatives,tp,fp,fp_at_all_positives
+ChipSuite_published,6,1404,6,0,0
+ChipSuite_val90,6,1404,6,1026,0
+template_sqdiff_shift,6,1404,6,631,503
+template_zncc,6,1404,4,434,717
+intensity_knn,6,1404,6,298,113
+hog_svm,6,1404,6,146,89
+extra_trees,6,1404,6,62,39
+pixel_mlp,6,1404,5,29,196
+cell_cnn,6,1404,5,6,69

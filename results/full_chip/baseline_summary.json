@@ -1,0 +1,172 @@
+{
+  "source_commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "opencv": "4.6.0",
+  "numpy": "1.23.0",
+  "tile_count": 1116,
+  "per_cell": [
+    {
+      "policy": "frozen",
+      "cell_kind": "functional",
+      "total": 222962,
+      "scored": 217886,
+      "no_native_roi": 2782,
+      "no_template": 1528,
+      "reference_only": 766,
+      "alarms": 123,
+      "known": 6,
+      "tp": 6,
+      "fp": 117,
+      "known_scored": 6
+    },
+    {
+      "policy": "frozen",
+      "cell_kind": "filler",
+      "total": 230888,
+      "scored": 74161,
+      "no_native_roi": 156727,
+      "no_template": 0,
+      "reference_only": 0,
+      "alarms": 4,
+      "known": 4,
+      "tp": 4,
+      "fp": 0,
+      "known_scored": 4
+    },
+    {
+      "policy": "online",
+      "cell_kind": "functional",
+      "total": 222962,
+      "scored": 218878,
+      "no_native_roi": 2782,
+      "no_template": 0,
+      "reference_only": 1302,
+      "alarms": 121,
+      "known": 6,
+      "tp": 6,
+      "fp": 115,
+      "known_scored": 6
+    },
+    {
+      "policy": "online",
+      "cell_kind": "filler",
+      "total": 230888,
+      "scored": 74161,
+      "no_native_roi": 156727,
+      "no_template": 0,
+      "reference_only": 0,
+      "alarms": 4,
+      "known": 4,
+      "tp": 4,
+      "fp": 0,
+      "known_scored": 4
+    },
+    {
+      "policy": "extended",
+      "cell_kind": "functional",
+      "total": 222962,
+      "scored": 218878,
+      "no_native_roi": 2782,
+      "no_template": 0,
+      "reference_only": 1302,
+      "alarms": 123,
+      "known": 6,
+      "tp": 6,
+      "fp": 117,
+      "known_scored": 6
+    },
+    {
+      "policy": "extended",
+      "cell_kind": "filler",
+      "total": 230888,
+      "scored": 74161,
+      "no_native_roi": 156727,
+      "no_template": 0,
+      "reference_only": 0,
+      "alarms": 4,
+      "known": 4,
+      "tp": 4,
+      "fp": 0,
+      "known_scored": 4
+    },
+    {
+      "policy": "leave_one_out",
+      "cell_kind": "functional",
+      "total": 222962,
+      "scored": 219867,
+      "no_native_roi": 2782,
+      "no_template": 0,
+      "reference_only": 313,
+      "alarms": 123,
+      "known": 6,
+      "tp": 6,
+      "fp": 117,
+      "known_scored": 6
+    },
+    {
+      "policy": "leave_one_out",
+      "cell_kind": "filler",
+      "total": 230888,
+      "scored": 74161,
+      "no_native_roi": 156727,
+      "no_template": 0,
+      "reference_only": 0,
+      "alarms": 4,
+      "known": 4,
+      "tp": 4,
+      "fp": 0,
+      "known_scored": 4
+    }
+  ],
+  "all_views_unique_candidates": [
+    {
+      "policy": "frozen",
+      "cell_kind": "functional",
+      "unique_candidates": 139,
+      "tp": 6,
+      "fp": 133
+    },
+    {
+      "policy": "frozen",
+      "cell_kind": "filler",
+      "unique_candidates": 4,
+      "tp": 4,
+      "fp": 0
+    },
+    {
+      "policy": "online",
+      "cell_kind": "functional",
+      "unique_candidates": 141,
+      "tp": 6,
+      "fp": 135
+    },
+    {
+      "policy": "online",
+      "cell_kind": "filler",
+      "unique_candidates": 4,
+      "tp": 4,
+      "fp": 0
+    }
+  ],
+  "all_views_raw_candidates": {
+    "frozen_fill": 6,
+    "frozen_std": 150,
+    "online_fill": 6,
+    "online_std": 153
+  },
+  "all_views_first_references": {
+    "frozen_fill": 0,
+    "frozen_std": 766,
+    "online_fill": 0,
+    "online_std": 1302
+  },
+  "distinct_placements_with_multiple_native_views": 31649,
+  "local_crop_policy": "All native observations are evaluated in original tile order. For per-placement results use designated full-chip tile if the native ROI survives, otherwise first surviving view. A physical template placement is always marked reference-only in its policy.",
+  "reference_policy": "Online: first observed per oriented type, original traversal starting at (10,10). Frozen: first native ROI belonging to a training row on its exact training TIFF. Extended: frozen where available else online. Leave-one-out additionally compares a reference placement to a distinct second physical placement of its oriented type, preferring a train row. Fillers use their own upstream Algorithm2, without a template.",
+  "status_values": {
+    "-2": "no oriented training template",
+    "-1": "no native ROI",
+    "0": "scored",
+    "2": "reference-only"
+  },
+  "reproducibility": "Upstream run_90nm.py settings, original Hough lines and stateful filtering; all alarms + every 1009th ID cross-checked against Algorithm3_4.analyze_bbox. All raw filler decisions from Algorithm2. No cell-identification or HTML stage is used since neither changes detection decisions."
+}

@@ -1,0 +1,2 @@
+candidate_id,tile_x_px,tile_y_px,vias,cell_id,gds_x_um,gds_y_um,gds_x1_um,gds_y1_um,candidate,gds_reference
+29_10_0,546,3161,16,90-283878,426.0,664.96,434.96,668.08,1,"CellReference (""FILL_TU"", at (426.0, 665.26), rotation None, magnification None, reflection False)"

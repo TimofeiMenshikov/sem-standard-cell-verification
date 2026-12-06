@@ -1,0 +1,56 @@
+[
+  {
+    "filename": "Tile_012-011-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 10,
+    "grid_y": 11,
+    "corrected_global_x": 37077,
+    "global_y": 42123,
+    "placements": 614
+  },
+  {
+    "filename": "Tile_011-038-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 37,
+    "grid_y": 10,
+    "corrected_global_x": 136435,
+    "global_y": 38035,
+    "placements": 462
+  },
+  {
+    "filename": "Tile_018-038-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 37,
+    "grid_y": 17,
+    "corrected_global_x": 136457,
+    "global_y": 63943,
+    "placements": 702
+  },
+  {
+    "filename": "Tile_026-012-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 11,
+    "grid_y": 25,
+    "corrected_global_x": 40923,
+    "global_y": 93887,
+    "placements": 592
+  },
+  {
+    "filename": "Tile_030-029-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 28,
+    "grid_y": 29,
+    "corrected_global_x": 103541,
+    "global_y": 108365,
+    "placements": 628
+  },
+  {
+    "filename": "Tile_038-035-000000_0-000.s0001_e00.tif",
+    "split": "external",
+    "grid_x": 34,
+    "grid_y": 37,
+    "corrected_global_x": 125700,
+    "global_y": 137679,
+    "placements": 483
+  }
+]

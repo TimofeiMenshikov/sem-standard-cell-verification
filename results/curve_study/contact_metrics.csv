@@ -1,0 +1,5 @@
+method,positive,negative,prevalence,roc_auc,average_precision,positive_rank,positive_rank_end,positive_score,false_alarms_at_positive_score
+rms,1,60,0.01639344262295082,0.9166666666666666,0.16666666666666666,6,6,3.5163119,5
+simple_max_px,1,60,0.01639344262295082,1.0,1.0,1,1,8.9826778,0
+position_score,1,60,0.01639344262295082,1.0,1.0,1,1,9.2112228,0
+native_frozen,1,60,0.01639344262295082,1.0,1.0,1,1,1.1666666666666667,0

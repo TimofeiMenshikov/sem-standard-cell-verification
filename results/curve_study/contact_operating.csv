@@ -1,0 +1,5 @@
+method,positive,negative,tp,fp,tn,fn,fpr,recall,precision,threshold,comparison
+rms,1,60,0,0,60,1,0.0,0,,4.4600372314453125,>
+simple_max_px,1,60,1,1,59,0,0.016666666666666666,1,0.5,1.9486213074889707,>
+position_score,1,60,1,1,59,0,0.016666666666666666,1,0.5,1.728004629623454,>
+native_frozen,1,60,1,0,60,0,0.0,1,1.0,1.0,>

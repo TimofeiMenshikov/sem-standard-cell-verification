@@ -1,0 +1,43 @@
+{
+  "target": "90-330522",
+  "native_roi_tiles": {
+    "observed": [
+      "Tile_018-038-000000_0-000.s0001_e00.tif",
+      3458,
+      2726,
+      3644,
+      3015
+    ],
+    "frozen": [
+      "Tile_013-038-000000_0-000.s0001_e00.tif",
+      2681,
+      3799,
+      2866,
+      4088
+    ],
+    "online": [
+      "Tile_013-037-000000_0-000.s0001_e00.tif",
+      1416,
+      2934,
+      1602,
+      3223
+    ]
+  },
+  "native_roi_note": "TIFF x0,y0,x1,y1 in image orientation, prior to R180 normalization.",
+  "same_type": "UO",
+  "same_orientation": "R180",
+  "control_pool": "All fresh nominal UO R180 scorable by both full-chip native baselines.",
+  "source_commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "opencv": "4.6.0",
+  "levels": [
+    "native",
+    "half",
+    "32x64",
+    "gds_native",
+    "gds_saved_32x64"
+  ],
+  "degradation": "Same native crop and physical field of view for query and template. INTER_AREA downsampling in TIFF axes, followed by INTER_LINEAR restoration before unmodified detector. 32 columns x 64 rows in TIFF orientation corresponds to 32 rows x 64 columns after transpose.",
+  "gds_levels": "gds_native uses the project's original (different) GDS crop. gds_saved_32x64 uses the exact input saved in images.npy, returned to native axes by reversing the common R180 and transpose, then enlarged with linear interpolation. Bit-identical regeneration from the original GDS crops is checked for every input.",
+  "scope": "All five rows apply a fixed native image/mask detector. Original CNN is not retrained. The first three hold native ROI fixed. Last two hold project GDS ROI fixed.",
+  "reference_paper": "https://eprint.iacr.org/2022/1720.pdf#page=17"
+}

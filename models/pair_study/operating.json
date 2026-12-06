@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "primary_method": "expanded_pair_multi",
+  "references_per_type_max": 8,
+  "target_validation_recall": 0.9,
+  "thresholds": {
+    "original_cnn": 5.631117820739746,
+    "expanded_cnn": 4.51486873626709,
+    "original_pair_single": 1.1948039531707764,
+    "original_pair_multi": 1.0964689254760742,
+    "expanded_pair_single": 0.7476993799209595,
+    "expanded_pair_multi": 0.8329938650131226,
+    "expanded_combined": 0.18489571359038753
+  },
+  "scales": {
+    "cnn": [
+      1.2595556378364563,
+      14.37231736490503
+    ],
+    "pair": [
+      -0.5478605031967163,
+      10.671204268932343
+    ]
+  },
+  "calibration": {
+    "center": 1.6167703168220955,
+    "scale": 6.103808251530372,
+    "slope": 6.878700153073045,
+    "intercept": -2.809196484135738,
+    "prior": 0.01
+  },
+  "fusion": "Unweighted mean of the CNN and pair risks after median/IQR scaling on the common validation pairs."
+}

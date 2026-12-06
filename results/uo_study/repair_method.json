@@ -1,0 +1,19 @@
+{
+  "neural": "expanded_combined",
+  "neural_threshold": 0.18489571359038753,
+  "image_threshold": 0.123,
+  "via_threshold": 0.006,
+  "reference_selection": "First training instances from up to three other distinct TIFFs of the same GDS type and orientation, in original ChipSuite traversal order; exclude primary reference field.",
+  "retest_rule": "When native and neural disagree, use absolute majority among additional native decisions. An exact tie or no additional reference falls back to primary native decision.",
+  "structural_rule": "Raise an alarm on primary via disagreement; require the neural ensemble to corroborate a primary grayscale-only disagreement. Original thresholds throughout.",
+  "repair_alerts_csv": "One row per union candidate on fresh_paired. Filter hybrid_flag=1 for the review queue. Other scored cells have all four flags false.",
+  "candidate_count": 363,
+  "additional_reference_counts": {
+    "2": 7,
+    "3": 313,
+    "0": 20,
+    "1": 23
+  },
+  "primary_native_flags_reproduced": 363,
+  "evaluation": "Single previously inspected 90 nm die and previously inspected six test positives; fresh excludes all training/validation fields. New-only has no positive examples."
+}

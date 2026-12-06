@@ -1,0 +1,9 @@
+case,method,total,alarms
+nominal,neural_ensemble,528,0
+nominal,native_train_reference,528,0
+nominal,primary_via_only,528,0
+nominal,primary_via_or_neural_confirmed_image,528,0
+counterfactual,neural_ensemble,528,432
+counterfactual,native_train_reference,528,361
+counterfactual,primary_via_only,528,223
+counterfactual,primary_via_or_neural_confirmed_image,528,361

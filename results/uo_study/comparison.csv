@@ -1,0 +1,9 @@
+method,known,ordinary,found,false_alarms,uo_alarm
+original_cnn,6,160354,5,574,0
+expanded_cnn,6,160354,5,339,0
+expanded_combined,6,160354,5,287,0
+native_frozen,6,160354,6,108,1
+native_online,6,160354,6,104,1
+upsampled_control,6,160354,5,426,0
+native_detail,6,160354,5,698,0
+hybrid_via_or_neural_confirmed_image,6,160354,6,93,1

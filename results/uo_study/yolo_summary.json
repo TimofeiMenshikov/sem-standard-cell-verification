@@ -1,0 +1,192 @@
+{
+  "model": "Ultralytics YOLO11n detect, one contact class, pretrained COCO",
+  "device": "mps",
+  "dataset": "Real ChipSuite 90 nm native SEM, original Algorithm 3.4 ROIs before resampling",
+  "source_commit": "323f2b565e3bc168e266d7593d0f3fc6f6990afe",
+  "config": {
+    "seed": 2609,
+    "letterbox_px": 256,
+    "epochs": 12,
+    "batch": 8,
+    "workers": 0,
+    "best_checkpoint": "Ultralytics detection fitness on nominal validation fields",
+    "weight_source": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+    "weight_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "model_sha256": "ecb8b9851ef9c14d1b6b7d337b694c11263d5d2e5a57eacfa32bdac067b893e3"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "ultralytics": "8.3.200",
+    "scipy": "1.18.1",
+    "opencv_inference": "5.1.0",
+    "numpy_inference": "2.5.5",
+    "pseudo_python": "3.10",
+    "pseudo_numpy": "1.23.0",
+    "pseudo_opencv": "4.6.0"
+  },
+  "labels": "ChipSuite-generated centers, fixed 16x16 native-pixel pseudo boxes; tested agreement with this teacher, no independent manual contact truth",
+  "scope": "One already studied functional mismatch. Does not evaluate six cases or whole-chip false alarms.",
+  "samples": {
+    "train": {
+      "crops": 144,
+      "tiles": 62,
+      "types": 15,
+      "pseudo_centers": 1978,
+      "known_changes": 0
+    },
+    "val": {
+      "crops": 47,
+      "tiles": 8,
+      "types": 1,
+      "pseudo_centers": 772,
+      "known_changes": 0
+    },
+    "test": {
+      "crops": 35,
+      "tiles": 4,
+      "types": 1,
+      "pseudo_centers": 560,
+      "known_changes": 1
+    }
+  },
+  "split": "Training ordinary cells of multiple types from old train fields; fresh nominal UO R180 in grid columns <=35 for validation; fresh UO R180 in columns >=37 for test. No neighboring training fields in val/test (Chebyshev distance >1).",
+  "detection_metric": "One-to-one matching of predicted and pseudo centers at <=4 native pixels; confidence picked on validation F1, tie to higher cutoff",
+  "confidence_grid": [
+    {
+      "confidence": 0.01,
+      "matched": 772,
+      "extra": 4868,
+      "missed": 0,
+      "precision": 0.13687943262411348,
+      "recall": 1.0,
+      "f1": 0.24079850280723644
+    },
+    {
+      "confidence": 0.02,
+      "matched": 772,
+      "extra": 296,
+      "missed": 0,
+      "precision": 0.7228464419475655,
+      "recall": 1.0,
+      "f1": 0.8391304347826087
+    },
+    {
+      "confidence": 0.05,
+      "matched": 772,
+      "extra": 77,
+      "missed": 0,
+      "precision": 0.9093050647820966,
+      "recall": 1.0,
+      "f1": 0.9524984577421345
+    },
+    {
+      "confidence": 0.1,
+      "matched": 772,
+      "extra": 55,
+      "missed": 0,
+      "precision": 0.9334945586457074,
+      "recall": 1.0,
+      "f1": 0.965603502188868
+    },
+    {
+      "confidence": 0.2,
+      "matched": 772,
+      "extra": 9,
+      "missed": 0,
+      "precision": 0.9884763124199744,
+      "recall": 1.0,
+      "f1": 0.9942047649710238
+    },
+    {
+      "confidence": 0.35,
+      "matched": 771,
+      "extra": 2,
+      "missed": 1,
+      "precision": 0.9974126778783958,
+      "recall": 0.9987046632124352,
+      "f1": 0.9980582524271845
+    },
+    {
+      "confidence": 0.5,
+      "matched": 767,
+      "extra": 0,
+      "missed": 5,
+      "precision": 1.0,
+      "recall": 0.9935233160621761,
+      "f1": 0.9967511371020142
+    },
+    {
+      "confidence": 0.7,
+      "matched": 737,
+      "extra": 0,
+      "missed": 35,
+      "precision": 1.0,
+      "recall": 0.9546632124352331,
+      "f1": 0.9768058316766071
+    },
+    {
+      "confidence": 0.85,
+      "matched": 602,
+      "extra": 0,
+      "missed": 170,
+      "precision": 1.0,
+      "recall": 0.7797927461139896,
+      "f1": 0.87627365356623
+    }
+  ],
+  "confidence": 0.35,
+  "contacts_validation": {
+    "matched": 771,
+    "extra": 2,
+    "missed": 1,
+    "precision": 0.9974126778783958,
+    "recall": 0.9987046632124352,
+    "f1": 0.9980582524271845
+  },
+  "contacts_test_ordinary": {
+    "matched": 544,
+    "extra": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "contacts_test_mismatch": {
+    "matched": 16,
+    "extra": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "reference": "90-221972",
+  "reference_contacts_yolo": 16,
+  "geometry_metric": "Translation candidates from all within-25 px pair offsets or zero; one reciprocal-neighbor refinement. RMS of two pooled directions of nearest-center distances with each distance clipped at 12 native pixels.",
+  "geometry_threshold_policy": "Strictly greater than maximum on ordinary validation UO R180",
+  "geometry_threshold_px": 4.4600372314453125,
+  "test_normal_min_px": 0.4451807737350464,
+  "test_normal_max_px": 0.9488735198974609,
+  "test_normal_median_px": 0.6055369675159454,
+  "test_case": {
+    "cell_id": "90-330522",
+    "split": "test",
+    "type": "UO",
+    "orientation": "R180",
+    "known_change": 1,
+    "tile": "Tile_018-038-000000_0-000.s0001_e00.tif",
+    "n_pseudo": 16,
+    "n_yolo": 16,
+    "geometry_px": 3.5163118839263916,
+    "shift_x": 1.0716379880905151,
+    "shift_y": -2.6918318271636963,
+    "flag": 0
+  },
+  "test_geometry": {
+    "TP": 0,
+    "FP": 0,
+    "TN": 34,
+    "FN": 1
+  }
+}
